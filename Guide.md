@@ -1,7 +1,5 @@
 Original text: https://github.com/devbean/QtCipherSqlitePlugin/wiki/Guide-for-1.3
 
-This is a users guide for 1.3. If you are looking for earlier versions, please check other wiki pages.
-
 ## Table of contents
 
 - [Compile from source](#compile)
